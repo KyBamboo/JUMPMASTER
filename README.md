@@ -4,7 +4,7 @@ A behind-the-lines airborne commando game. Jump from a transport, steer your can
 
 ![JUMPMASTER — standing in the door over Operation Timberwolf](screenshots/hero.png)
 
-**[▶ Play in your browser](https://kybamboo.github.io/jumpmaster/)** — or download [`jumpmaster.html`](jumpmaster.html) and open it. No install, no server, runs offline.
+**[▶ Play in your browser](https://kybamboo.github.io/JUMPMASTER/jumpmaster.html)** — or download [`jumpmaster.html`](jumpmaster.html) and open it. No install, no server, runs offline.
 
 ## How to play
 
